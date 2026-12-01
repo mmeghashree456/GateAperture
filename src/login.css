@@ -1,0 +1,49 @@
+.account-page {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 24px 16px;
+  background: radial-gradient(ellipse at 50% 0%, #e2eee3 0%, var(--canvas) 67%);
+}
+
+.account-card { width: min(100%, 435px); overflow: hidden; }
+.account-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 24px;
+  background: var(--sidebar);
+  color: #f4f9f4;
+}
+.account-brand strong { display: block; font-size: 1.04rem; letter-spacing: -.025em; }
+.account-brand div > span { display: block; color: #b1cbb9; font-size: .7rem; font-weight: 650; letter-spacing: .09em; }
+.account-content { padding: 24px; }
+.account-content h1 { font-size: 1.55rem; font-weight: 740; letter-spacing: -.03em; line-height: 1.18; }
+.account-content p { margin-top: 7px; color: var(--muted); font-size: var(--sans-sm); }
+.account-actions { display: grid; gap: 8px; margin-top: 20px; }
+.account-actions .button { min-height: 39px; font-size: var(--sans-sm); }
+.account-footer { padding: 14px 24px 18px; border-top: 1px solid var(--line); background: #fafbf9; }
+.account-footer p { color: var(--muted); font-size: var(--sans-xs); }
+.account-footer a {
+  display: inline-block;
+  margin-top: 5px;
+  color: var(--green-dark);
+  font-size: var(--sans-sm);
+  font-weight: 670;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.account-actions small { color: var(--muted); font-size: var(--sans-xs); }
+.account-content .form-error { color: #7e312e; margin-top: 12px; }
+.account-text-link {
+  justify-self: start; color: var(--green-dark); font-size: var(--sans-sm);
+  font-weight: 680; text-decoration: underline; text-underline-offset: 3px;
+}
+.account-content .account-notice {
+  border-radius: 5px; padding: 8px 10px; color: var(--green-dark);
+  background: var(--green-soft); font-size: var(--sans-sm);
+}
+.recovery-settings { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
+.recovery-settings summary { color: var(--green-dark); font-size: var(--sans-sm); font-weight: 680; }
+.recovery-settings .account-actions { margin-top: 10px; }
+.recovery-code { display: block; overflow-wrap: anywhere; font: .86rem var(--number-font); }
